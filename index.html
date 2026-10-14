@@ -1,19 +1,346 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Cheick Bougadary Djidani TRAORÉ</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Fichier CSS externe -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="style2.css">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Bonjour et bienvenue dans cette formation sur Git et Github</h1>
-    <ul>
-        <li>Introduction à Git</li>
-        <li>Création et gestion de dépôts</li>
-        <li>Collaboration sur GitHub</li>
 
-    </ul>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            dark: '#0f172a',
+                        },
+                        accent: {
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-100 font-sans text-slate-800 min-h-screen antialiased py-0 md:py-8 print-p-0">
+
+    <!-- En-tête des actions (Bouton Impression / Export PDF) -->
+    <div class="max-w-5xl mx-auto px-4 mb-4 flex justify-between items-center no-print">
+        <a href="#" class="text-xs text-slate-500 hover:text-slate-700 flex items-center gap-1">
+            <i class="fa-solid fa-arrow-left"></i> CV Officiel
+        </a>
+        <div class="flex gap-2">
+            <button id="printBtn" class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium shadow-md hover:shadow-lg transition-all flex items-center gap-2 text-sm">
+                <i class="fa-solid fa-print"></i> Imprimer / Télécharger en PDF
+            </button>
+        </div>
+    </div>
+
+    <!-- Page principale du CV -->
+    <main class="max-w-5xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden print-shadow-none print-w-full print-m-0 print-p-0">
+        <div class="flex flex-col lg:flex-row min-h-[1000px]">
+            
+            <!-- SIDEBAR GAUCHE -->
+            <aside class="w-full lg:w-1/3 bg-slate-900 text-slate-100 p-6 md:p-8 flex flex-col justify-between print-sidebar">
+                <div>
+                    <!-- Photo / Avatar & Identity -->
+                    <div class="text-center pb-6 border-b border-slate-700">
+                        <div class="w-28 h-28 mx-auto rounded-full bg-gradient-to-tr from-brand-500 to-accent-500 p-1 mb-4 shadow-lg flex items-center justify-center">
+                            <div class="w-full h-full bg-slate-800 rounded-full flex items-center justify-center text-3xl font-bold text-white tracking-wider">
+                                CT
+                            </div>
+                        </div>
+                        <h1 class="text-xl font-bold text-white tracking-tight">Cheick Bougadary Djidani TRAORÉ</h1>
+                        <p class="text-accent-500 text-xs font-semibold uppercase tracking-wider mt-2 leading-relaxed">
+                            Informatique de Gestion <br>&amp; Ressources Minérales
+                        </p>
+                    </div>
+
+                    <!-- Coordonnées & Infos -->
+                    <div class="py-6 border-b border-slate-700 text-sm space-y-3">
+                        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-address-card text-brand-500"></i> Contact &amp; Infos
+                        </h2>
+                        
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-slate-400 mt-1 w-4 text-center"></i>
+                            <div>
+                                <a href="tel:+22371046912" class="hover:text-brand-500 transition-colors block">+223 71 04 69 12</a>
+                                <a href="tel:+22350422831" class="hover:text-brand-500 transition-colors block">+223 50 42 28 31</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-slate-400 mt-1 w-4 text-center"></i>
+                            <a href="mailto:traorecheickbougadarydjidani@gmail.com" class="hover:text-brand-500 transition-colors break-all text-xs">
+                                traorecheickbougadarydjidani@gmail.com
+                            </a>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-slate-400 mt-1 w-4 text-center"></i>
+                            <span class="text-xs text-slate-300">Kalabancoro Plateau/ KATI, Rue 136, Porte 1068, Bamako, Mali</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-cake-candles text-slate-400 w-4 text-center"></i>
+                            <span class="text-xs text-slate-300">Né le 21/05/2003 à Bamako</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-user text-slate-400 w-4 text-center"></i>
+                            <span class="text-xs text-slate-300">Célibataire | Nationalité Malienne</span>
+                        </div>
+                    </div>
+
+                    <!-- Compétences Techniques -->
+                    <div class="py-6 border-b border-slate-700 text-sm space-y-4">
+                        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2">
+                            <i class="fa-solid fa-code text-brand-500"></i> Compétences Techniques
+                        </h2>
+
+                        <div>
+                            <p class="text-xs font-semibold text-slate-300 mb-1.5"><i class="fa-solid fa-laptop-code text-accent-500 mr-1"></i> Programmation &amp; Web</p>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">HTML5</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">CSS3</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">VBA</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">Dart</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">Flutter</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">WordPress</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-xs font-semibold text-slate-300 mb-1.5"><i class="fa-solid fa-map-location-dot text-accent-500 mr-1"></i> Collecte &amp; SIG / Géologie</p>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">KoboToolbox</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">QGIS qt6</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">Surfer</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-xs font-semibold text-slate-300 mb-1.5"><i class="fa-solid fa-cubes text-accent-500 mr-1"></i> Bureautique &amp; Design</p>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">MS Office</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">MS Excel</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">Photoshop</span>
+                                <span class="bg-slate-800 text-slate-200 px-2 py-0.5 rounded text-xs border border-slate-700 print-badge">Packet Tracer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Langues -->
+                    <div class="py-6 border-b border-slate-700 text-sm">
+                        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-language text-brand-500"></i> Langues
+                        </h2>
+                        <div class="space-y-2">
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-200 font-medium">Bambara</span>
+                                    <span class="text-accent-500">Bon (Maternelle)</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-accent-500 h-full w-5/6"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-200 font-medium">Français</span>
+                                    <span class="text-accent-500">Bon</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-accent-500 h-full w-5/6"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs mb-1">
+                                    <span class="text-slate-200 font-medium">Anglais</span>
+                                    <span class="text-slate-400">Assez Bon</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="bg-brand-500 h-full w-3/5"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personne de référence -->
+                    <div class="pt-6 text-sm">
+                        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-user-check text-brand-500"></i> Personne de Référence
+                        </h2>
+                        <div class="bg-slate-800/60 p-3 rounded-lg border border-slate-700/80">
+                            <p class="font-semibold text-slate-200 text-sm">Safiatou TOGOLA</p>
+                            <p class="text-xs text-slate-400 mt-1 flex items-center gap-2">
+                                <i class="fa-solid fa-phone text-xs"></i> +223 76 32 00 97
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1 flex items-center gap-2 break-all">
+                                <i class="fa-solid fa-envelope text-xs"></i> safiatoutogola1@gmail.com
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-slate-800 text-center text-slate-500 text-[10px] no-print">
+                    CV Numérique - Cheick B. D. Traoré
+                </div>
+            </aside>
+
+            <!-- ZONE PRINCIPALE DROITE -->
+            <section class="w-full lg:w-2/3 p-6 md:p-8 flex flex-col justify-between bg-white">
+                
+                <div class="space-y-8">
+                    <!-- Profil / Résumé Professionnel -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-bullseye text-brand-600"></i> Profil Professionnel
+                        </h2>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Polyvalent et rigoureux, titulaire d'une double formation en <strong>Informatique de Gestion</strong> et en <strong>Ressources Minérales &amp; Énergétiques</strong>. Fort de compétences avancées en gestion informatique, collecte de données et outils scientifiques (SIG), je m'investis avec dynamisme dans les projets de développement, d'analyse et de gestion technique.
+                        </p>
+                    </div>
+
+                    <!-- Éducation / Diplômes -->
+                    <div class="print-break-inside-avoid">
+                        <h2 class="text-lg font-bold text-slate-900 pb-2 border-b-2 border-brand-600 flex items-center gap-2 mb-6">
+                            <i class="fa-solid fa-graduation-cap text-brand-600"></i> Éducation &amp; Diplômes
+                        </h2>
+
+                        <div class="relative border-l-2 border-slate-200 ml-3 space-y-6 pl-6">
+                            <div class="relative group">
+                                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-600 border-4 border-white shadow"></div>
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                                    <h3 class="font-bold text-slate-900 text-base">Licence en Ressources Minérales et Énergétiques</h3>
+                                    <span class="text-xs font-semibold px-2.5 py-1 bg-brand-50 text-brand-700 rounded-full w-fit mt-1 sm:mt-0">2021 - 2026</span>
+                                </div>
+                                <p class="text-sm font-medium text-slate-700 mt-0.5">Faculté des Sciences et Techniques (FST) <span class="text-slate-400">| Badalabougou</span></p>
+                            </div>
+
+                            <div class="relative group">
+                                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-600 border-4 border-white shadow"></div>
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                                    <h3 class="font-bold text-slate-900 text-base">Licence en Informatique de Gestion</h3>
+                                    <span class="text-xs font-semibold px-2.5 py-1 bg-brand-50 text-brand-700 rounded-full w-fit mt-1 sm:mt-0">2021 - 2023</span>
+                                </div>
+                                <p class="text-sm font-medium text-slate-700 mt-0.5">Aptech Mali <span class="text-slate-400">| Hippodrome</span></p>
+                                <div class="mt-2 text-xs bg-slate-50 p-2.5 rounded-lg border border-slate-200 text-slate-600 italic">
+                                    <strong class="font-semibold text-slate-700 not-italic">Sujet de mémoire :</strong> "Gestion d'un site de vente BKO-shop, cas de la société Mali Services"
+                                </div>
+                            </div>
+
+                            <div class="relative group">
+                                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-400 border-4 border-white"></div>
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                                    <h3 class="font-bold text-slate-900 text-base">Baccalauréat Malien</h3>
+                                    <span class="text-xs font-semibold px-2.5 py-1 bg-slate-100 text-slate-600 rounded-full w-fit mt-1 sm:mt-0">2020</span>
+                                </div>
+                                <p class="text-sm font-medium text-slate-700 mt-0.5">Lycée Saint-Pierre-Claver (LSC) <span class="text-slate-400">| Bamako</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expériences Professionnelles -->
+                    <div class="print-break-inside-avoid">
+                        <h2 class="text-lg font-bold text-slate-900 pb-2 border-b-2 border-brand-600 flex items-center gap-2 mb-6">
+                            <i class="fa-solid fa-briefcase text-brand-600"></i> Expériences Professionnelles
+                        </h2>
+
+                        <div class="relative border-l-2 border-slate-200 ml-3 space-y-6 pl-6">
+                            <div class="relative">
+                                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-accent-600 border-4 border-white shadow"></div>
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                                    <h3 class="font-bold text-slate-900 text-base">Assistant Informaticien</h3>
+                                    <span class="text-xs font-semibold px-2.5 py-1 bg-accent-50 text-accent-700 rounded-full w-fit mt-1 sm:mt-0">01 Juin - 31 Juillet 2024</span>
+                                </div>
+                                <p class="text-sm font-semibold text-brand-700">ONG ADAC <span class="font-normal text-slate-500">(Association pour le Développement et l'Appui aux Communautés) — Bamako</span></p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside space-y-1">
+                                    <li>Stage de qualification professionnelle axé sur l'élaboration et la gestion de budget via Microsoft Excel.</li>
+                                    <li>Support technique informatique et assistance aux opérations quotidiennes de l'association.</li>
+                                </ul>
+                            </div>
+
+                            <div class="relative">
+                                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-accent-600 border-4 border-white shadow"></div>
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline">
+                                    <h3 class="font-bold text-slate-900 text-base">Assistant Informaticien</h3>
+                                    <span class="text-xs font-semibold px-2.5 py-1 bg-accent-50 text-accent-700 rounded-full w-fit mt-1 sm:mt-0">01 Juillet - 31 Août 2023</span>
+                                </div>
+                                <p class="text-sm font-semibold text-brand-700">ONG ADAC <span class="font-normal text-slate-500">(Association pour le Développement et l'Appui aux Communautés) — Bamako</span></p>
+                                <ul class="mt-2 text-xs text-slate-600 list-disc list-inside space-y-1">
+                                    <li>Stage de qualification professionnelle spécialisé dans la mise à jour et la maintenance du site web.</li>
+                                    <li>Gestion des contenus digitaux et vérification de la cohérence de la plateforme internet.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formations Supplémentaires -->
+                    <div class="print-break-inside-avoid">
+                        <h2 class="text-lg font-bold text-slate-900 pb-2 border-b-2 border-brand-600 flex items-center gap-2 mb-4">
+                            <i class="fa-solid fa-certificate text-brand-600"></i> Formations Supplémentaires
+                        </h2>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">Informatique Générale &amp; Programmation</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> Expert-Lab, Bamako</p>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">KoboToolbox &amp; Excel</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> OMAFES, Bamako</p>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">Gestion Durable des Terres et des Eaux (GDTE)</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> OMAFES, Bamako</p>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">Communication, Plaidoyer et Lobbying</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> OMAFES, Bamako</p>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">Violence Basée sur le Genre (VBG)</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> OMAFES, Bamako</p>
+                            </div>
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-200/80 hover:border-brand-500 transition-colors">
+                                <p class="font-bold text-slate-800 text-sm">Santé Sexuelle et Reproductive (SSR)</p>
+                                <p class="text-slate-500 mt-1 flex items-center gap-1"><i class="fa-solid fa-building text-slate-400"></i> OMAFES, Bamako</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer du CV -->
+                <div class="mt-8 pt-4 border-t border-slate-200 flex justify-between items-center text-xs text-slate-400">
+                    <span>Certifié exact sur l'honneur</span>
+                    <span>Mis à jour en 2026</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Fichier JavaScript externe -->
+    <script src="script.js"></script>
 </body>
 </html>
