@@ -18,19 +18,41 @@
 <body class="bg-slate-900 font-sans text-slate-100 min-h-screen antialiased">
 
     <!-- NAVBAR -->
-    <nav class="fixed top-0 w-full bg-slate-900/90 backdrop-blur border-b border-slate-800 z-50 py-4 px-6">
+    <nav id="navbar" class="fixed top-0 w-full bg-slate-900/90 backdrop-blur border-b border-slate-800 z-50 py-4 px-6 transition-all duration-300">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
             <a href="#" class="text-xl font-bold text-white tracking-wider flex items-center gap-2">
                 <span class="text-brand-500">&lt;</span>Cheick<span class="text-accent-500">/&gt;</span>
             </a>
+
+            <!-- Liens Desktop -->
             <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
-                <a href="#accueil" class="hover:text-brand-500 transition-colors">Accueil</a>
-                <a href="#projets" class="hover:text-brand-500 transition-colors">Projets</a>
-                <a href="#parcours" class="hover:text-brand-500 transition-colors">Parcours</a>
-                <a href="#competences" class="hover:text-brand-500 transition-colors">Compétences</a>
-                <a href="#contact" class="hover:text-brand-500 transition-colors">Contact</a>
+                <a href="#accueil" class="nav-link hover:text-brand-500 transition-colors">Accueil</a>
+                <a href="#projets" class="nav-link hover:text-brand-500 transition-colors">Projets</a>
+                <a href="#parcours" class="nav-link hover:text-brand-500 transition-colors">Parcours</a>
+                <a href="#competences" class="nav-link hover:text-brand-500 transition-colors">Compétences</a>
+                <a href="#contact" class="nav-link hover:text-brand-500 transition-colors">Contact</a>
             </div>
-            <a href="#contact" class="bg-gradient-to-r from-brand-600 to-accent-600 text-white px-4 py-2 rounded-lg text-xs font-semibold hover:opacity-90 transition-opacity">
+
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-gradient-to-r from-brand-600 to-accent-600 text-white px-4 py-2 rounded-lg text-xs font-semibold hover:opacity-90 transition-opacity">
+                    Me contacter
+                </a>
+            </div>
+
+            <!-- Bouton Hamburger Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none" aria-label="Menu Mobile">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile déroulant -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 mt-4 pt-4 pb-2 space-y-3 px-2">
+            <a href="#accueil" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Accueil</a>
+            <a href="#projets" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Projets</a>
+            <a href="#parcours" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Parcours</a>
+            <a href="#competences" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Compétences</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:bg-slate-800 hover:text-white">Contact</a>
+            <a href="#contact" class="mobile-nav-link block w-full text-center bg-gradient-to-r from-brand-600 to-accent-600 text-white px-4 py-2 rounded-lg text-xs font-semibold mt-2">
                 Me contacter
             </a>
         </div>
@@ -40,13 +62,13 @@
     <section id="accueil" class="pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
         <div class="md:w-2/3 space-y-6">
             <div class="inline-flex items-center gap-2 px-3 py-1 bg-brand-500/10 border border-brand-500/20 rounded-full text-brand-500 text-xs font-semibold">
-                <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span> Développeur &amp; Spécialiste Données
+                <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span> Développeur Web &amp; Spécialiste Données
             </div>
             <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
                 Cheick Bougadary Djidani <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-accent-500">TRAORÉ</span>
             </h1>
             <p class="text-slate-400 text-base md:text-lg leading-relaxed">
-                Double diplômé en <strong>Informatique de Gestion</strong> et <strong>Ressources Minérales &amp; Énergétiques</strong>. Passionné par la création d'applications web, l'optimisation de bases de données et la digitalisation des processus de collecte sur le terrain.
+                Diplômé en <strong>Ressources Minérales &amp; Énergétiques</strong> et passionné d'informatique. Spécialisé en développement web (PHP, Python, FastAPI), gestion de bases de données et ingénierie de formulaires de collecte (XLSForm/ODK/KoboToolbox).
             </p>
             <div class="flex flex-wrap gap-4 pt-2">
                 <a href="#projets" class="px-6 py-3 bg-brand-600 hover:bg-brand-700 text-white font-medium rounded-xl shadow-lg transition-all flex items-center gap-2 text-sm">
@@ -98,7 +120,7 @@
                         </div>
                     </div>
                     <div class="p-6 pt-0">
-                        <a href="projets/siteun.html" class="inline-flex items-center gap-2 text-xs font-semibold text-brand-500 hover:text-brand-400 transition-colors">
+                        <a href="projets/template_siteun.html" class="inline-flex items-center gap-2 text-xs font-semibold text-brand-500 hover:text-brand-400 transition-colors">
                             En savoir plus sur ce projet <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>
@@ -156,6 +178,120 @@
                     </div>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+   <!-- SECTION PARCOURS -->
+    <section id="parcours" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-2">Expérience &amp; Formation</h2>
+            <h3 class="text-3xl font-bold text-white">Mon Parcours Académique et Professionnel</h3>
+            <p class="text-slate-400 text-sm mt-3">Une double compétence technique combinant sciences de la terre et développement logiciel.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <!-- Formations Académiques -->
+            <div class="space-y-6">
+                <h4 class="text-xl font-bold text-white flex items-center gap-3 border-b border-slate-800 pb-3">
+                    <i class="fa-solid fa-graduation-cap text-brand-500"></i> Formations &amp; Diplômes
+                </h4>
+                
+                <div class="relative pl-6 border-l-2 border-slate-800 space-y-8">
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-brand-500"></div>
+                        <span class="text-xs font-semibold text-brand-500">Licence Académique</span>
+                        <h5 class="text-base font-bold text-white mt-1">Ressources Minérales &amp; Énergétiques</h5>
+                        <p class="text-xs text-slate-400">Géologie appliquée, cartographie et prospection minière.</p>
+                    </div>
+
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-900 border-2 border-accent-500"></div>
+                        <span class="text-xs font-semibold text-accent-500">Informatique &amp; Web</span>
+                        <h5 class="text-base font-bold text-white mt-1">Développement Web &amp; Bases de Données</h5>
+                        <p class="text-xs text-slate-400">Conception d'applications web dynamiques, gestion de bases de données relationnelles.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ateliers & Formations Pratiques -->
+            <div class="space-y-6">
+                <h4 class="text-xl font-bold text-white flex items-center gap-3 border-b border-slate-800 pb-3">
+                    <i class="fa-solid fa-laptop-code text-accent-500"></i> Ateliers &amp; Formations Pratiques
+                </h4>
+
+                <div class="space-y-4">
+                    <div class="bg-slate-800/40 border border-slate-800 p-4 rounded-xl hover:border-brand-500/30 transition-colors">
+                        <div class="flex justify-between items-start mb-1">
+                            <h5 class="text-sm font-bold text-white">Atelier Git &amp; GitHub</h5>
+                            <span class="text-[10px] bg-brand-500/20 text-brand-400 px-2 py-0.5 rounded font-semibold">Orange Digital Center Mali</span>
+                        </div>
+                        <p class="text-xs text-slate-400">Immersion pratique de 2 jours sur le versioning, la gestion des branches et le travail collaboratif.</p>
+                    </div>
+
+                    <div class="bg-slate-800/40 border border-slate-800 p-4 rounded-xl hover:border-brand-500/30 transition-colors">
+                        <div class="flex justify-between items-start mb-1">
+                            <h5 class="text-sm font-bold text-white">Gestion de Projet &amp; Remote Management</h5>
+                            <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">DisasterReady</span>
+                        </div>
+                        <p class="text-xs text-slate-400">Modules validés en gestion de projet, coordination et suivi à distance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- SECTION COMPÉTENCES -->
+    <section id="competences" class="py-20 bg-slate-800/50 border-y border-slate-800 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-2">Expertise</h2>
+                <h3 class="text-3xl font-bold text-white">Mes Compétences Techniques</h3>
+                <p class="text-slate-400 text-sm mt-3">Les technologies et outils que j'utilise concrètement dans mes projets.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Categorie 1: Développement Web -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="w-12 h-12 bg-brand-500/10 text-brand-500 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-3">Développement Web</h4>
+                    <ul class="space-y-2.5 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-500"></i> PHP / PHP PDO</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-500"></i> MySQL / Bases de données</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-500"></i> Python (Bases / Scripts)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-500"></i> HTML5 / CSS3</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-500"></i> Tailwind CSS</li>
+                    </ul>
+                </div>
+
+                <!-- Categorie 2: Outils & Versioning -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="w-12 h-12 bg-accent-500/10 text-accent-500 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-3">Outils &amp; Méthodes</h4>
+                    <ul class="space-y-2.5 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent-500"></i> Git &amp; GitHub</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent-500"></i> Gestion de projet (DisasterReady)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent-500"></i> Formulaires &amp; Saisie de données</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent-500"></i> Diagnostic &amp; Maintenance matériel</li>
+                    </ul>
+                </div>
+
+                <!-- Categorie 3: Design & Multimédia -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                    <div class="w-12 h-12 bg-emerald-500/10 text-emerald-500 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-3">Design &amp; Infographie</h4>
+                    <ul class="space-y-2.5 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Adobe Photoshop</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Canva &amp; Figma</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> CapCut (Montage vidéo)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Création de visuels / Bannières</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>

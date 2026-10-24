@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Siteun - Portfolio de Cheick Bougadary Djidani TRAORÉ</title>
+    
+    <!-- CDN Tailwind CSS & FontAwesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Fichier CSS Externe -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-slate-900 font-sans text-slate-100 min-h-screen antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-slate-900/95 backdrop-blur border-b border-slate-800 z-50 py-4 px-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="../index.html" class="text-xl font-bold text-white tracking-wider flex items-center gap-2">
+                <span class="text-brand-500">&lt;</span>Cheick<span class="text-accent-500">/&gt;</span>
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="../index.html#projets" class="text-xs font-semibold text-slate-300 hover:text-brand-500 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-left"></i> Retour aux projets
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER DU PROJET -->
+    <header class="pt-32 pb-12 px-6 max-w-5xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-brand-500/10 border border-brand-500/20 rounded-full text-brand-500 text-xs font-semibold mb-4">
+            <span class="w-2 h-2 rounded-full bg-brand-500"></span> Application Web &amp; Gestion de Livraisons
+        </div>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
+            Plateforme <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-accent-500">Siteun</span>
+        </h1>
+        <p class="text-slate-400 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
+            Application web interactive conçue pour structurer la présentation de services, fluidifier le suivi des livraisons, et offrir des tableaux de bord adaptés à chaque rôle (Administrateurs, Livreurs, Clients).
+        </p>
+
+        <!-- Badgets technos -->
+        <div class="flex flex-wrap justify-center gap-2 mt-6">
+            <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">HTML5 / CSS3</span>
+            <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">PHP / PHP PDO</span>
+            <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">MySQL</span>
+            <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">Tailwind CSS</span>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="py-12 px-6 max-w-5xl mx-auto space-y-16">
+
+        <!-- SECTION : CONTEXTE & OBJECTIFS -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-slate-800/40 border border-slate-800 p-8 rounded-2xl space-y-4">
+                <div class="w-10 h-10 bg-brand-500/10 text-brand-500 rounded-xl flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">Contexte &amp; Objectifs</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">
+                    Siteun a été pensé pour répondre à un besoin réel : simplifier la gestion opérationnelle des flux de commandes et de livraisons. L'objectif était de concevoir un outil centralisé où l'administrateur garde le contrôle total, les livreurs gèrent leurs tournées sur le terrain, et les clients suivent leurs requêtes en toute transparence.
+                </p>
+            </div>
+
+            <div class="bg-slate-800/40 border border-slate-800 p-8 rounded-2xl space-y-4">
+                <div class="w-10 h-10 bg-accent-500/10 text-accent-500 rounded-xl flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">Défis &amp; Solutions Techniques</h3>
+                <p class="text-slate-400 text-xs md:text-sm leading-relaxed">
+                    <strong>Le défi majeur :</strong> Gérer les rôles et les accès de manière sécurisée (contrôle d'accès par session selon qu'on soit Admin, Livreur ou Client).<br>
+                    <strong>La solution :</strong> Mise en place d'une architecture PHP robuste avec vérification des sessions et requêtes SQL optimisées sous MySQL pour éviter les fuites de données inter-utilisateurs.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION : GALERIE DES 13 IMAGES -->
+        <section class="space-y-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-2">Immersion visuelle</h2>
+                <h3 class="text-3xl font-bold text-white">Captures d'écran de l'application</h3>
+                <p class="text-slate-400 text-sm mt-2">Découvrez les différents écrans et interfaces développés pour Siteun.</p>
+            </div>
+
+            <!-- Grille des images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- 1. Accueil -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/page_accueil.png" alt="Page d'Accueil Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : accueil.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-brand-500/20 text-brand-400 px-2 py-0.5 rounded font-semibold">Public</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Page d'Accueil</h4>
+                        <p class="text-xs text-slate-400 mt-1">Vitrine de présentation des services et accès aux différents espaces.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Login -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/page_login.png" alt="Page de Connexion Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : login.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-brand-500/20 text-brand-400 px-2 py-0.5 rounded font-semibold">Authentification</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Espace de Connexion</h4>
+                        <p class="text-xs text-slate-400 mt-1">Interface sécurisée de routage par rôle (Admin, Livreur, Client).</p>
+                    </div>
+                </div>
+
+                <!-- 3. Admin 1 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin1.png" alt="Admin - Tableau de bord" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin1.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (1/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Tableau de Bord Global</h4>
+                        <p class="text-xs text-slate-400 mt-1">Vue d'ensemble des statistiques et des indicateurs clés.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Admin 2 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin2.png" alt="Admin - Gestion Utilisateurs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin2.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (2/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Gestion des colis</h4>
+                        <p class="text-xs text-slate-400 mt-1">Administration des colis avec attribution aux livreurs.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Admin 3 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin3.png" alt="Admin - Suivi des Commandes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin3.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (3/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Gestion des livreurs</h4>
+                        <p class="text-xs text-slate-400 mt-1">Ajout et supervision des livreurs ainsi que le montant des livraisons en temps réel.</p>
+                    </div>
+                </div>
+
+                <!-- 6. Admin 4 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin4.png" alt="Admin - Attributions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin4.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (4/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Gestion des clients</h4>
+                        <p class="text-xs text-slate-400 mt-1">Création et gestion des profils clients avec suivi des commandes.</p>
+                    </div>
+                </div>
+
+                <!-- 7. Admin 5 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin5.png" alt="Admin - Rapports & Bilans" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin5.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (5/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Configurations</h4>
+                        <p class="text-xs text-slate-400 mt-1">Ajout des quartiers</p>
+                    </div>
+                </div>
+
+                <!-- 8. Admin 6 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin6.png" alt="Admin - Paramètres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin6.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (6/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Bilan et comptabilisation</h4>
+                        <p class="text-xs text-slate-400 mt-1">Bilan financier et comptabilisation mensuelle des transactions.</p>
+                    </div>
+                </div>
+
+                <!-- 9. Admin 7 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/admin7.png" alt="Admin - Sécurité & Logs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin7.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (7/7)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Journal de caisse</h4>
+                        <p class="text-xs text-slate-400 mt-1">Suivi des opérations de caisse et des transactions financières.</p>
+                    </div>
+                </div>
+
+                <!-- 10. Livreur 1 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/livreur1.png" alt="Livreur - Missions en cours" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : livreur1.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-semibold">Livreur (1/2)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Missions Attribuées</h4>
+                        <p class="text-xs text-slate-400 mt-1">Liste des courses assignées au livreur connecté.</p>
+                    </div>
+                </div>
+
+                <!-- 11. Livreur 2 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/livreur2.png" alt="Livreur - Historique & Statut" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : livreur2.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-semibold">Livreur (2/2)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Mise à jour des Statuts</h4>
+                        <p class="text-xs text-slate-400 mt-1">Validation de la livraison effectuée et historique des courses.</p>
+                    </div>
+                </div>
+
+                <!-- 12. Client 1 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/client1.png" alt="Client - Passer une commande" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : client1.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded font-semibold">Client (1/2)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Nouvelle Demande</h4>
+                        <p class="text-xs text-slate-400 mt-1">Formulaire client pour initier une commande ou une livraison.</p>
+                    </div>
+                </div>
+
+                <!-- 13. Client 2 -->
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
+                        <img src="../projets/siteun/client2.png" alt="Client - Suivi en direct" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : client2.png</span>'">
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded font-semibold">Client (2/2)</span>
+                        <h4 class="text-sm font-bold text-white mt-1">Suivi de Commande</h4>
+                        <p class="text-xs text-slate-400 mt-1">Visualisation de l'état d'avancement de la livraison en cours.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-6 border-t border-slate-800 text-center text-slate-500 text-xs">
+        <p>© 2026 Cheick Bougadary Djidani TRAORÉ - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
