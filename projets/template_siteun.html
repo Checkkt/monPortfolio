@@ -43,7 +43,7 @@
             Application web interactive conçue pour structurer la présentation de services, fluidifier le suivi des livraisons, et offrir des tableaux de bord adaptés à chaque rôle (Administrateurs, Livreurs, Clients).
         </p>
 
-        <!-- Badgets technos -->
+        <!-- Badges technos -->
         <div class="flex flex-wrap justify-center gap-2 mt-6">
             <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">HTML5 / CSS3</span>
             <span class="bg-slate-800 text-slate-300 text-xs px-3 py-1 rounded-full border border-slate-700">PHP / PHP PDO</span>
@@ -79,21 +79,21 @@
             </div>
         </section>
 
-        <!-- SECTION : GALERIE DES 13 IMAGES -->
+        <!-- SECTION : GALERIE DES IMAGES -->
         <section class="space-y-8">
             <div class="text-center max-w-2xl mx-auto">
                 <h2 class="text-xs font-bold text-brand-500 uppercase tracking-widest mb-2">Immersion visuelle</h2>
                 <h3 class="text-3xl font-bold text-white">Captures d'écran de l'application</h3>
-                <p class="text-slate-400 text-sm mt-2">Découvrez les différents écrans et interfaces développés pour Siteun.</p>
+                <p class="text-slate-400 text-sm mt-2">Cliquez sur une image pour l'agrandir en plein écran.</p>
             </div>
 
-            <!-- Grille des images -->
+            <!-- Grille des images (avec onclick pour la Lightbox) -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
                 <!-- 1. Accueil -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/page_accueil.png', 'Page d\'Accueil Siteun')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/page_accueil.png" alt="Page d'Accueil Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : accueil.png</span>'">
+                        <img src="../projets/siteun/page_accueil.png" alt="Page d'Accueil Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-brand-500/20 text-brand-400 px-2 py-0.5 rounded font-semibold">Public</span>
@@ -103,9 +103,9 @@
                 </div>
 
                 <!-- 2. Login -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/page_login.png', 'Espace de Connexion')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/page_login.png" alt="Page de Connexion Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : login.png</span>'">
+                        <img src="../projets/siteun/page_login.png" alt="Page de Connexion Siteun" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-brand-500/20 text-brand-400 px-2 py-0.5 rounded font-semibold">Authentification</span>
@@ -115,9 +115,9 @@
                 </div>
 
                 <!-- 3. Admin 1 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin1.png', 'Tableau de Bord Global')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin1.png" alt="Admin - Tableau de bord" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin1.png</span>'">
+                        <img src="../projets/siteun/admin1.png" alt="Admin - Tableau de bord" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (1/7)</span>
@@ -127,9 +127,9 @@
                 </div>
 
                 <!-- 4. Admin 2 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin2.png', 'Gestion des colis')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin2.png" alt="Admin - Gestion Utilisateurs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin2.png</span>'">
+                        <img src="../projets/siteun/admin2.png" alt="Admin - Gestion Utilisateurs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (2/7)</span>
@@ -139,9 +139,9 @@
                 </div>
 
                 <!-- 5. Admin 3 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin3.png', 'Gestion des livreurs')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin3.png" alt="Admin - Suivi des Commandes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin3.png</span>'">
+                        <img src="../projets/siteun/admin3.png" alt="Admin - Suivi des Commandes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (3/7)</span>
@@ -151,9 +151,9 @@
                 </div>
 
                 <!-- 6. Admin 4 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin4.png', 'Gestion des clients')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin4.png" alt="Admin - Attributions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin4.png</span>'">
+                        <img src="../projets/siteun/admin4.png" alt="Admin - Attributions" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (4/7)</span>
@@ -163,9 +163,9 @@
                 </div>
 
                 <!-- 7. Admin 5 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin5.png', 'Configurations (Quartiers)')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin5.png" alt="Admin - Rapports & Bilans" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin5.png</span>'">
+                        <img src="../projets/siteun/admin5.png" alt="Admin - Rapports & Bilans" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (5/7)</span>
@@ -175,9 +175,9 @@
                 </div>
 
                 <!-- 8. Admin 6 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin6.png', 'Bilan et comptabilisation')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin6.png" alt="Admin - Paramètres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin6.png</span>'">
+                        <img src="../projets/siteun/admin6.png" alt="Admin - Paramètres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (6/7)</span>
@@ -187,9 +187,9 @@
                 </div>
 
                 <!-- 9. Admin 7 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/admin7.png', 'Journal de caisse')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/admin7.png" alt="Admin - Sécurité & Logs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : admin7.png</span>'">
+                        <img src="../projets/siteun/admin7.png" alt="Admin - Sécurité & Logs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-accent-500/20 text-accent-400 px-2 py-0.5 rounded font-semibold">Admin (7/7)</span>
@@ -199,9 +199,9 @@
                 </div>
 
                 <!-- 10. Livreur 1 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/livreur1.png', 'Missions Attribuées')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/livreur1.png" alt="Livreur - Missions en cours" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : livreur1.png</span>'">
+                        <img src="../projets/siteun/livreur1.png" alt="Livreur - Missions en cours" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-semibold">Livreur (1/2)</span>
@@ -211,9 +211,9 @@
                 </div>
 
                 <!-- 11. Livreur 2 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/livreur2.png', 'Mise à jour des Statuts')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/livreur2.png" alt="Livreur - Historique & Statut" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : livreur2.png</span>'">
+                        <img src="../projets/siteun/livreur2.png" alt="Livreur - Historique & Statut" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-semibold">Livreur (2/2)</span>
@@ -223,9 +223,9 @@
                 </div>
 
                 <!-- 12. Client 1 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/client1.png', 'Nouvelle Demande Client')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/client1.png" alt="Client - Passer une commande" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : client1.png</span>'">
+                        <img src="../projets/siteun/client1.png" alt="Client - Passer une commande" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded font-semibold">Client (1/2)</span>
@@ -235,9 +235,9 @@
                 </div>
 
                 <!-- 13. Client 2 -->
-                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group">
+                <div class="bg-slate-800/50 border border-slate-800 rounded-xl overflow-hidden group cursor-pointer hover:border-brand-500 transition-all" onclick="openLightbox('../projets/siteun/client2.png', 'Suivi de Commande Client')">
                     <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center">
-                        <img src="../projets/siteun/client2.png" alt="Client - Suivi en direct" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.parentElement.innerHTML='<span class=\'text-slate-500 text-xs italic\'>Image : client2.png</span>'">
+                        <img src="../projets/siteun/client2.png" alt="Client - Suivi en direct" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="p-4">
                         <span class="text-[10px] bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded font-semibold">Client (2/2)</span>
@@ -251,10 +251,48 @@
 
     </main>
 
+    <!-- LIGHTBOX MODAL (Plein écran) -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 hidden justify-center items-center flex-col p-4" onclick="closeLightbox()">
+        <span class="absolute top-5 right-8 text-white text-4xl font-bold cursor-pointer hover:text-slate-300">&times;</span>
+        <img class="max-w-[90%] max-h-[80vh] rounded-lg shadow-2xl object-contain" id="lightbox-img" src="" alt="Agrandissement">
+        <div id="lightbox-caption" class="mt-4 text-white text-base font-medium text-center"></div>
+    </div>
+
     <!-- FOOTER -->
     <footer class="py-6 border-t border-slate-800 text-center text-slate-500 text-xs">
         <p>© 2026 Cheick Bougadary Djidani TRAORÉ - Tous droits réservés.</p>
     </footer>
+
+    <!-- SCRIPT JS COMPLET (Lightbox & Menu) -->
+    <script>
+        function openLightbox(imageSrc, title) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+
+            if (lightbox && lightboxImg && lightboxCaption) {
+                lightboxImg.src = imageSrc;
+                lightboxCaption.textContent = title;
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+            }
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox) {
+                lightbox.classList.remove('flex');
+                lightbox.classList.add('hidden');
+            }
+        }
+
+        // Fermeture avec la touche Échap du clavier
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
 
 </body>
 </html>

@@ -62,43 +62,32 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.addEventListener('scroll', highlightNavOnScroll);
 });
-function openLightbox(imageSrc, title) {
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-  const lightboxCaption = document.getElementById('lightbox-caption');
 
-  lightboxImg.src = imageSrc;
-  lightboxCaption.textContent = title;
-  lightbox.style.display = 'flex';
+// 4. Gestion de la Lightbox (Agrandissement d'images)
+function openLightbox(imageSrc, title) {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    if (lightbox && lightboxImg && lightboxCaption) {
+        lightboxImg.src = imageSrc;
+        lightboxCaption.textContent = title;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+    }
 }
 
 function closeLightbox() {
-  document.getElementById('lightbox').style.display = 'none';
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox) {
+        lightbox.classList.remove('flex');
+        lightbox.classList.add('hidden');
+    }
 }
 
-// Fermer avec la touche Échap
+// Fermeture avec la touche Échap (Escape)
 document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') {
-    closeLightbox();
-  }
+    if (e.key === 'Escape') {
+        closeLightbox();
+    }
 });
- function openLightbox(imageSrc, title) {
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            const lightboxCaption = document.getElementById('lightbox-caption');
-
-            lightboxImg.src = imageSrc;
-            lightboxCaption.textContent = title;
-            lightbox.style.display = 'flex';
-        }
-
-        function closeLightbox() {
-            document.getElementById('lightbox').style.display = 'none';
-        }
-
-        // Fermeture avec la touche Échap
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape') {
-                closeLightbox();
-            }
-        });
