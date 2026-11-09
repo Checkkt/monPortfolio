@@ -127,3 +127,15 @@ body {
   font-weight: bold;
   cursor: pointer;
 }
+/* h1{
+  text-align: center;
+  margin-left:auto;
+  margin-right:auto;
+} */
+ .hero_container {
+    text-align: center;
+    max-width: 900 px;
+    margin: 0 auto;
+    padding: 60px 20px;
+
+ }
