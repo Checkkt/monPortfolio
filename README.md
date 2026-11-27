@@ -33,5 +33,5 @@ L'objectif de ce portfolio est de centraliser mes projets et d'offrir une vitrin
 Si tu souhaites tester ou modifier ce projet localement :
 
 1. Clone le dépôt :
-   ```bash
+   bash
    git clone [https://github.com/Checkkt/monPortfolio.git](https://github.com/Checkkt/monPortfolio.git)
