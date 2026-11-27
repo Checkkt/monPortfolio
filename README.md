@@ -6,7 +6,7 @@ Bienvenue sur le dépôt de mon portfolio web. Ce projet présente mon parcours,
 
 L'objectif de ce portfolio est de centraliser mes projets et d'offrir une vitrine claire et interactive à d'éventuels recruteurs, partenaires ou clients. Le site est conçu pour être léger, rapide et entièrement adaptatif (responsive) sur ordinateur comme sur mobile.
 
-🔗 **Lien vers le site en ligne :** [https://Checkkt.github.io/monPortfolio/](https://Checkkt.github.io/monPortfolio/) *(à mettre à jour avec ton lien GitHub Pages)*
+🔗 **Lien vers le site en ligne :** [https://checkkt.github.io/monPortfolio/](https://checkkt.github.io/monPortfolio/) 
 
 ## Technologies utilisées
 
